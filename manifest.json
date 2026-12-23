@@ -1,0 +1,25 @@
+{
+"name": "REACH | Random Testing Manager",
+"short_name": "REACH Testing",
+"description": "Random client testing selection and register manager for REACH Piketon Office.",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"orientation": "any",
+"background_color": "#FFFFFF",
+"theme_color": "#4F46E5",
+"icons": [
+{
+"src": "https://raw.githubusercontent.com/ManyLith/REACH/main/Colorful%20elephant%20heart%20app%20icon.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "https://raw.githubusercontent.com/ManyLith/REACH/main/Colorful%20elephant%20heart%20app%20icon.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
